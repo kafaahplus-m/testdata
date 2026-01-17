@@ -1,0 +1,9 @@
+{
+  "name": "كفاءة بلس - المنصة الذكية للصيانة",
+  "description": "نظام إدارة الصيانة المنزلية الشامل - إصدار الإنتاج",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
